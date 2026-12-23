@@ -215,7 +215,6 @@ st.markdown("""
   <p>ML-powered analysis of ₦57.1 billion disbursed across 37 states and FCT,
      tracking 8,309 primary health facilities over Q1–Q3 2025.</p>
   <div class="hero-meta">
-    <span>Published: <strong>October 2026</strong></span>
     <span>Developed by: <strong>Lawal Lawal Ali</strong></span>
     <span>Model: <strong>Random Forest · ROC-AUC 0.793</strong></span>
     <span>🔴 <strong>3 states</strong> flagged CRITICAL</span>
@@ -691,7 +690,7 @@ with tab4:
             showlegend=False,
             uniformtext_minsize=8,
             uniformtext_mode="hide",
-            yaxis=dict(tickfont=dict(size=11)),
+            yaxis=dict(tickfont=dict(size=11), autorange="reversed"),
         )
         st.plotly_chart(fig_feat, use_container_width=True)
 
