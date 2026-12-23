@@ -212,7 +212,7 @@ CONFUSION_MATRIX = {
 st.markdown("""
 <div class="hero-banner">
   <h1>🏥 BHCPF Accountability Tracker — 2025 Public Report</h1>
-  <p>ML-powered analysis of ₦57.1 billion disbursed across 37 states and FCT,
+  <p>ML-powered analysis of ₦57.1 billion disbursed across 36 states and FCT,
      tracking 8,309 primary health facilities over Q1–Q3 2025.</p>
   <div class="hero-meta">
     <span>Developed by: <strong>Lawal Lawal Ali</strong></span>
@@ -835,7 +835,7 @@ with tab5:
     ds1.info("**BHCPF Disbursement Records**\nQ1 & Q2 from Excel spreadsheets. Q3 from NPHCDA PDF. Source: Federal Ministry of Health / NPHCDA.")
     ds2.info("**PHC Facility Registry**\n8,309 facilities with state, LGA, ward, name, and functional status. Source: NPHCDA national registry.")
     ds3.warning("**Population Estimates**\nNPC 2023 state projections (2006 census base). **Limitation:** not a fresh enumeration.")
-    ds4.info("**Analysis Pipeline**\nPython 3 · scikit-learn · pandas · scipy. Developed by Lawal Lawal Ali, October 2026.")
+    ds4.info("**Analysis Pipeline**\nPython 3 · scikit-learn · pandas · scipy. Developed by Lawal Lawal Ali.")
 
 # ─────────────────────────────────────────────────────────────────────────────
 # TAB 6: RISK PREDICTOR
