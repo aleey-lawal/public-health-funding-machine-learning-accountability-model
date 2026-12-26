@@ -95,4 +95,4 @@ This report is for public accountability purposes only. Anomaly flags do not con
 
 ---
 
-*Developed by Lawal Lawal Ali · October 2026 · PPDC Nigeria*
+*Developed by Lawal Lawal Ali · PPDC Nigeria*
